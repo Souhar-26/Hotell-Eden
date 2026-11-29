@@ -653,3 +653,11 @@ a {
     color: #ffffff;
     border-color: #4a382c;
 }
+/* Tydligare text på inaktiva demo-knappar */
+.person4-sida form button:disabled,
+.person4-sida form button:disabled:hover {
+    background-color: #c5a878;
+    color: #4a382c;
+    opacity: 1;
+    cursor: not-allowed;
+}
