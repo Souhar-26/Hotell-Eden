@@ -638,3 +638,18 @@ a {
 #kontakt-rubrik {
     color: #4a382c;
 }
+/* Rubriker inuti konferensformulärets rutor */
+.konferens-formular legend {
+    float: left;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 15px;
+    color: #4a382c;
+    font-weight: bold;
+}
+/* Gör texten synlig när musen är över återställningsknappen */
+.person4-sida form button[type="reset"]:hover {
+    background-color: #4a382c;
+    color: #ffffff;
+    border-color: #4a382c;
+}
