@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurang | Hotell Eden</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/restaurang.css">
+</head>
+
+<body>
+  <header class="huvudmeny">
+    <div class="container meny-container">
+      <a class="logotyp" href="index.html">
+        <img src="images/Logga.PNG" alt="Hotell Eden">
+      </a>
+
+      <nav aria-label="Huvudmeny">
+        <ul class="meny">
+          <li><a href="index.html">Startsida</a></li>
+          <li><a href="hotellrum.html">Hotellrum</a></li>
+          <li><a href="restaurang.html">Restaurang</a></li>
+          <li><a href="konferens.html">Konferens</a></li>
+          <li><a href="erbjudande.html">Erbjudande</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a class="boka-knapp" href="hotellrum.html">Boka nu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="om-oss-hero">
+      <h1>Restaurang</h1>
+    </section>
+
+    <!-- Restaurang – introduktion -->
+    <section class="restaurang-intro">
+      <p class="restaurang-underrubrik">
+        Restaurang Hotell Eden
+      </p>
+
+    <h2>Smaker att minnas</h2>
+
+    <p>
+    Välkommen till en restaurangupplevelse där
+    kvalitet, atmosfär och framför allt matglädje
+    står i fokus.
+   </p>
+
+   <p>
+    Hotell Eden vill skapa något mer än bara en
+    måltid. Med omsorg om varje detalj erbjuder
+    vi en inbjudande miljö där god mat och
+    trevligt sällskap får ta plats.
+   </p>
+
+   <p>
+    Oavsett om det gäller en romantisk middag,
+    en kväll med vänner eller ett speciellt
+    tillfälle är du alltid välkommen till
+    bords hos oss.
+   </p>
+
+  </section>
+   
+  <!-- Restaurang – meny -->
+  <section class="restaurang-meny">
+
+  <h2>Vår meny</h2>
+  <img src="images/restaurange5.jpg"
+     alt="Matservering på Hotell Eden"
+     class="restaurang-menybild">
+
+  <h3>Förrätter</h3>
+
+  <article>
+    <h4>Skagentoast</h4>
+    <p>Toast med skagenröra.</p>
+  </article>
+  
+  <article>
+    <h4>Råraka</h4>
+    <p>Krispig svensk potatisrätt.</p>
+  </article>
+
+<!-- Huvudrätter -->
+<h3>Huvudrätter</h3>
+
+<article>
+  <h4>Torsk</h4>
+  <p>Serveras med säsongens tillbehör.</p>
+</article>
+
+<article>
+  <h4>Kyckling</h4>
+  <p>Tillagad med omsorg och goda tillbehör.</p>
+</article>
+
+<article>
+  <h4>Entrecôte</h4>
+  <p>En klassisk kötträtt.</p>
+</article>
+
+<article>
+  <h4>Köttbullar</h4>
+  <p>En svensk klassiker.</p>
+</article>
+
+<article>
+  <h4>Vegetariskt alternativ</h4>
+  <p>Varierar efter säsong.</p>
+</article>
+
+<!-- Efterrätter -->
+<h3>Efterrätter</h3>
+
+<article>
+  <h4>Crème brûlée</h4>
+</article>
+
+<article>
+  <h4>Glass</h4>
+</article>
+
+<article>
+  <h4>Jordgubbar med grädde</h4>
+</article>
+
+<p class="meny-info">
+  Vår meny inspireras av svenska mattraditioner
+  och anpassas efter säsongens råvaror.
+</p>
+</section>
+
+<!-- Restaurang – erbjudanden och priser -->
+<section class="restaurang-priser">
+  <h2>Erbjudanden och priser</h2>
+
+  <ul>
+    <li>Trerättersmiddag – 800 kr/person</li>
+    <li>Dagens lunch – 175 kr</li>
+    <li>Klassisk brunchbuffé med dessert – 249 kr/person</li>
+  </ul>
+</section>
+
+<!-- Restaurang – öppettider -->
+<section class="restaurang-oppettider">
+  <h2>Öppettider</h2>
+  
+  <div class="restaurang-tider">
+  <p>Kl. 10.00–22.00</p>
+  </div>
+
+</section>
+
+<!-- Restaurang – bordsbokning -->
+<section class="restaurang-bokning">
+  <h2>Boka bord</h2>
+
+  <form>
+    <label for="rest-namn">Namn</label>
+    <input type="text" id="rest-namn" name="namn" required>
+
+    <label for="rest-epost">E-post</label>
+    <input type="email" id="rest-epost" name="epost" required>
+
+    <label for="rest-telefon">Telefon</label>
+    <input type="tel" id="rest-telefon" name="telefon" required>
+
+    <label for="rest-datum">Datum</label>
+    <input type="date" id="rest-datum" name="datum" required>
+
+    <label for="rest-tid">Tid</label>
+    <input type="time" id="rest-tid" name="tid" required>
+
+    <label for="rest-gaster">Antal gäster</label>
+    <input type="number" id="rest-gaster"
+           name="gaster" min="1" required>
+
+    <label for="rest-meddelande">Eventuellt meddelande</label>
+    <textarea id="rest-meddelande"
+              name="meddelande" rows="4"></textarea>
+
+    <button type="button" class="primar-knapp">Boka bord</button>
+  </form>
+
+</section>
+
+  </main>
+
+  <footer class="sidfot">
+    <div class="container">
+      <div class="sidfot-grid">
+        <div>
+          <h3>Hotell Eden</h3>
+          <p>En hotellupplevelse där historia möter modern lyx sedan 1953.</p>
+        </div>
+
+        <div>
+          <h3>Kontakt</h3>
+          <p>
+            Adress: Hotellgatan 1<br>
+            831 00 Östersund<br>
+            Telefon: 063-123 45 67<br>
+            E-post: info@hotelleden.se
+          </p>
+        </div>
+
+        <div>
+          <h3>Öppettider</h3>
+          <p>
+            Receptionen: 24 timmar<br>
+            Restaurangen: 07.00–22.00<br>
+            Spa: 09.00–21.00
+          </p>
+        </div>
+
+        <div>
+          <h3>Snabblänkar</h3>
+          <ul>
+            <li><a href="hotellrum.html">Hotellrum</a></li>
+            <li><a href="spa.html">Spa</a></li>
+            <li><a href="restaurang.html">Restaurang</a></li>
+            <li><a href="konferens.html">Konferens</a></li>
+            <li><a href="erbjudande.html">Erbjudanden</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">© 2026 Hotell Eden</p>
+    </div>
+  </footer>
+</body>
+</html>

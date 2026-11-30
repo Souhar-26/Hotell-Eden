@@ -1,0 +1,182 @@
+
+/* Spa – sidhuvud */
+/* Bakgrundsbild */
+.spa-hero {
+ background-image:
+  linear-gradient(
+    rgba(30, 25, 20, 0.15),
+    rgba(30, 25, 20, 0.15)
+  ),
+  url("../images/spa.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  max-width: 600px;
+  min-height: 650px;
+  margin: 0 auto;
+  padding: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* Huvudrubrik på bilden */
+.spa-hero h1 {
+  color: white;
+  font-family: Baskerville, Georgia, serif;
+  font-size: 42px;
+  text-align: center;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+  transform: translateY(30px);
+}
+
+/* Spa – introduktion */
+/* Inledningens placering */
+.spa-intro {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 48px 20px 16px;
+}
+
+/* Introduktionens huvudrubrik */
+.spa-intro h2 {
+  font-size: 40px;
+  font-weight: normal;
+  text-align: center;
+  color: #4a382c;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+/* Liten underrubrik */
+.spa-underrubrik {
+  text-align: center;
+  color: #9b7b49;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* Beige ruta runt introduktionstexten */
+.spa-intro > p:not(.spa-underrubrik) {
+  background-color: #eee6d8;
+  border-left: 3px solid #c5a878;
+  padding: 15px 20px;
+  margin: 0;
+}
+
+/* Extra luft längst ner i rutan */
+.spa-intro > p:last-of-type {
+  padding-bottom: 25px;
+}
+
+/* Spa – behandlingar och priser */
+/* Sektionens placering */
+.spa-behandlingar {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 16px 20px;
+}
+
+/* Rubrik */
+.spa-behandlingar h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: normal;
+}
+
+/* Lista */
+.spa-behandlingar ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Rutor för behandlingar */
+.spa-behandlingar li {
+  background-color: #eee6d8;
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  border-left: 3px solid #c5a878;
+}
+
+/* Spa – öppettider */
+/* Rubrik */
+.spa-oppettider-rubrik {
+  text-align: center;
+  font-size: 26px;
+  font-weight: normal;
+  margin: 25px 0 12px;
+}
+
+/* Ruta med öppettider */
+.spa-oppettider {
+  background-color: #eee6d8;
+  border-left: 3px solid #c5a878;
+  padding: 12px 20px;
+  text-align: center;
+}
+
+.spa-oppettider p {
+  margin: 0;
+}
+
+/* Spa – bokning */
+
+/* Bokningssektion */
+.spa-bokning {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 16px 20px 50px;
+}
+
+/* Bokningsrubrik */
+.spa-bokning h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: normal;
+  margin-bottom: 30px;
+}
+
+/* Bokningsformulär */
+.spa-bokning form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Etiketter */
+.spa-bokning label {
+  display: block;
+}
+
+/* Inmatningsfält */
+.spa-bokning input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* Bokningsknapp */
+.spa-bokning button {
+  width: 100%;
+  padding: 15px 20px;
+  background-color: #c5a878;
+  color: #ffffff;
+  border: 1px solid #c5a878;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Knapp vid hover */
+.spa-bokning button:hover {
+  background-color: #4a382c;
+  border-color: #4a382c;
+}

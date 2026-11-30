@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/spa.css">
 </head>
 
 <body>
@@ -22,7 +23,7 @@
         <ul class="meny">
           <li><a href="index.html">Startsida</a></li>
           <li><a href="hotellrum.html">Hotellrum</a></li>
-          <li><a href="resturang.html">Restaurang</a></li>
+          <li><a href="restaurang.html">Restaurang</a></li>
           <li><a href="konferens.html">Konferens</a></li>
           <li><a href="erbjudande.html">Erbjudande</a></li>
           <li><a href="om-oss.html">Om oss</a></li>
@@ -33,11 +34,84 @@
     </div>
   </header>
 
-  <main>
-    <section class="om-oss-hero">
-      <h1>Spa</h1>
-    </section>
-  </main>
+  
+<main>
+  <section class="spa-hero">
+  <h1>Spa</h1>
+</section>
+
+<section class="spa-intro">
+  <p class="spa-underrubrik">Spa på Hotell Eden</p>
+  <h2>Unna dig en stund av total avkoppling</h2>
+
+    <p>
+      Lämna vardagens tempo bakom dig och kliv in
+      i en värld av lugn och välbefinnande.
+    </p>
+
+    <p>
+      På Hotell Edens spa står ditt välmående i fokus.
+      Upplev en harmonisk miljö där avkoppling,
+      omsorg och komfort möts.
+    </p>
+
+    <p>
+      Med noggrant utvalda behandlingar och en rofylld
+      atmosfär skapar vi förutsättningar för en stund
+      där du kan koppla bort allt annat och bara njuta.
+    </p>
+  </section>
+
+  <section class="spa-behandlingar">
+
+       <h2>Spa-behandlingar och priser</h2>
+
+        <ul>
+         <li>Massage, 60 minuter – 2 000 kr</li>
+         <li>Spakort – 5 000 kr</li>
+         <li>Månadsmedlemskap – pris meddelas senare</li>
+         <li>Årsmedlemskap – pris meddelas senare</li>
+        </ul>
+     
+        <h2 class="spa-oppettider-rubrik">Öppetider</h2>
+       <div class="spa-oppettider"> 
+        <p>10.00–22.00</p>
+      </div>
+  </section>
+ 
+<!-- Spa-bokning -->
+<section class="spa-bokning">
+
+  <h2>Boka din spaupplevelse</h2>
+
+  <form>
+    <label for="spa-namn">Namn</label>
+    <input type="text" id="spa-namn" name="namn" required>
+
+    <label for="spa-epost">E-post</label>
+    <input type="email" id="spa-epost" name="epost" required>
+
+    <label for="spa-telefon">Telefon</label>
+    <input type="tel" id="spa-telefon" name="telefon" required>
+
+    <label for="spa-behandling">Typ av behandling</label>
+    <input type="text" id="spa-behandling" name="behandling" required>
+
+    <label for="spa-datum">Datum</label>
+    <input type="date" id="spa-datum" name="datum" required>
+
+    <label for="spa-tid">Önskad tid</label>
+    <input type="time" id="spa-tid" name="tid" required>
+
+    <label for="spa-personer">Antal personer</label>
+    <input type="number" id="spa-personer" name="personer"
+           min="1" required>
+
+    <button type="button">Boka din spaupplevelse</button>
+  </form>
+
+</section>
+</main>
 
   <footer class="sidfot">
     <div class="container">
@@ -62,7 +136,7 @@
           <p>
             Receptionen: 24 timmar<br>
             Restaurangen: 07.00–22.00<br>
-            Spa: 09.00–21.00
+            Spa: 10.00–22.00
           </p>
         </div>
 
@@ -71,7 +145,7 @@
           <ul>
             <li><a href="hotellrum.html">Hotellrum</a></li>
             <li><a href="spa.html">Spa</a></li>
-            <li><a href="resturang.html">Restaurang</a></li>
+            <li><a href="restaurang.html">Restaurang</a></li>
             <li><a href="konferens.html">Konferens</a></li>
             <li><a href="erbjudande.html">Erbjudanden</a></li>
             <li><a href="om-oss.html">Om oss</a></li>
