@@ -4,31 +4,32 @@
 .spa-hero {
  background-image:
   linear-gradient(
-    rgba(30, 25, 20, 0.15),
-    rgba(30, 25, 20, 0.15)
+  rgba(255, 250, 242, 0.20),
+  rgba(255, 250, 242, 0.20)
   ),
-  url("../images/spa.jpg");
+  url("../images/spa-ny.jpg");
 
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
 
-  max-width: 800px;
-  min-height: 750px;
-  margin: 0 auto;
-  padding: 35px;
+ width: 100%;
+ max-width: none;
+ min-height: 480px;
+ margin: 0;
+ padding: 35px;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-sizing: border-box;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ box-sizing: border-box;
 }
 
 /* Huvudrubrik på bilden */
 .spa-hero h1 {
   color: white;
   font-family: Baskerville, Georgia, serif;
-  font-size: 42px;
+  font-size: 60px;
   text-align: center;
   text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
   transform: translateY(30px);
