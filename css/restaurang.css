@@ -131,7 +131,7 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  max-width: 440px;
+  max-width: 500px;
   margin: 0 auto;
 }
 
@@ -145,12 +145,21 @@
 .restaurang-bokning input,
 .restaurang-bokning textarea {
   width: 100%;
-  padding: 7px 10px;
+  padding: 10px;
+  box-sizing:border-box;
   border: 1px solid #000000;
+  border-radius: 2px;
   background-color: #ffffff;
   color: #4a382c;
   font: inherit;
 }
+
+/* Höjd på inmatningsfält */
+.restaurang-bokning input {
+  height: 36px;
+  padding: 6px 10px;
+}
+
 
 
 /* Bokningsknapp */
