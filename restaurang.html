@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/restaurang.css">
 </head>
 
 <body>
@@ -38,6 +39,160 @@
     <section class="om-oss-hero">
       <h1>Restaurang</h1>
     </section>
+
+    <!-- Restaurang – introduktion -->
+    <section class="restaurang-intro">
+      <p class="restaurang-underrubrik">
+        Restaurang Hotell Eden
+      </p>
+
+    <h2>Smaker att minnas</h2>
+
+    <p>
+    Välkommen till en restaurangupplevelse där
+    kvalitet, atmosfär och framför allt matglädje
+    står i fokus.
+   </p>
+
+   <p>
+    Hotell Eden vill skapa något mer än bara en
+    måltid. Med omsorg om varje detalj erbjuder
+    vi en inbjudande miljö där god mat och
+    trevligt sällskap får ta plats.
+   </p>
+
+   <p>
+    Oavsett om det gäller en romantisk middag,
+    en kväll med vänner eller ett speciellt
+    tillfälle är du alltid välkommen till
+    bords hos oss.
+   </p>
+
+  </section>
+   
+  <!-- Restaurang – meny -->
+  <section class="restaurang-meny">
+
+  <h2>Vår meny</h2>
+  <img src="images/restaurange5.jpg"
+     alt="Matservering på Hotell Eden"
+     class="restaurang-menybild">
+
+  <h3>Förrätter</h3>
+
+  <article>
+    <h4>Skagentoast</h4>
+    <p>Toast med skagenröra.</p>
+  </article>
+  
+  <article>
+    <h4>Råraka</h4>
+    <p>Krispig svensk potatisrätt.</p>
+  </article>
+
+<!-- Huvudrätter -->
+<h3>Huvudrätter</h3>
+
+<article>
+  <h4>Torsk</h4>
+  <p>Serveras med säsongens tillbehör.</p>
+</article>
+
+<article>
+  <h4>Kyckling</h4>
+  <p>Tillagad med omsorg och goda tillbehör.</p>
+</article>
+
+<article>
+  <h4>Entrecôte</h4>
+  <p>En klassisk kötträtt.</p>
+</article>
+
+<article>
+  <h4>Köttbullar</h4>
+  <p>En svensk klassiker.</p>
+</article>
+
+<article>
+  <h4>Vegetariskt alternativ</h4>
+  <p>Varierar efter säsong.</p>
+</article>
+
+<!-- Efterrätter -->
+<h3>Efterrätter</h3>
+
+<article>
+  <h4>Crème brûlée</h4>
+</article>
+
+<article>
+  <h4>Glass</h4>
+</article>
+
+<article>
+  <h4>Jordgubbar med grädde</h4>
+</article>
+
+<p class="meny-info">
+  Vår meny inspireras av svenska mattraditioner
+  och anpassas efter säsongens råvaror.
+</p>
+</section>
+
+<!-- Restaurang – erbjudanden och priser -->
+<section class="restaurang-priser">
+  <h2>Erbjudanden och priser</h2>
+
+  <ul>
+    <li>Trerättersmiddag – 800 kr/person</li>
+    <li>Dagens lunch – 175 kr</li>
+    <li>Klassisk brunchbuffé med dessert – 249 kr/person</li>
+  </ul>
+</section>
+
+<!-- Restaurang – öppettider -->
+<section class="restaurang-oppettider">
+  <h2>Öppettider</h2>
+  
+  <div class="restaurang-tider">
+  <p>Kl. 10.00–22.00</p>
+  </div>
+
+</section>
+
+<!-- Restaurang – bordsbokning -->
+<section class="restaurang-bokning">
+  <h2>Boka bord</h2>
+
+  <form>
+    <label for="rest-namn">Namn</label>
+    <input type="text" id="rest-namn" name="namn" required>
+
+    <label for="rest-epost">E-post</label>
+    <input type="email" id="rest-epost" name="epost" required>
+
+    <label for="rest-telefon">Telefon</label>
+    <input type="tel" id="rest-telefon" name="telefon" required>
+
+    <label for="rest-datum">Datum</label>
+    <input type="date" id="rest-datum" name="datum" required>
+
+    <label for="rest-tid">Tid</label>
+    <input type="time" id="rest-tid" name="tid" required>
+
+    <label for="rest-gaster">Antal gäster</label>
+    <input type="number" id="rest-gaster"
+           name="gaster" min="1" required>
+
+    <label for="rest-meddelande">Eventuellt meddelande</label>
+    <textarea id="rest-meddelande"
+              name="meddelande" rows="4"></textarea>
+
+    <button type="button" class="primar-knapp">Boka bord</button>
+  </form>
+
+</section>
+
   </main>
 
   <footer class="sidfot">
@@ -72,7 +227,7 @@
           <ul>
             <li><a href="hotellrum.html">Hotellrum</a></li>
             <li><a href="spa.html">Spa</a></li>
-            <li><a href="resturang.html">Restaurang</a></li>
+            <li><a href="restaurang.html">Restaurang</a></li>
             <li><a href="konferens.html">Konferens</a></li>
             <li><a href="erbjudande.html">Erbjudanden</a></li>
             <li><a href="om-oss.html">Om oss</a></li>
