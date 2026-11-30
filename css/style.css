@@ -1,14 +1,17 @@
+/* Stilar för hotellets sidor. */
 .huvudmeny {
     background-color: #ffffff;
+    /* Skiljer menyn från innehållet med en tunn linje. */
     border-bottom: 1px solid #e7dfd2;
 }
 
+/* Primär knapp är huvudvalet; sekundär knapp är ett annat val. */
 .primar-knapp {
     background-color: #c5a878;
     color: #ffffff;
     border: 1px solid #c5a878;
 }
-/* universell selektorn påverkar alla element*/
+/* Alla element använder samma boxmodell. */
 * {
     box-sizing: border-box;
 }
@@ -41,14 +44,16 @@ a {
 .container {
     max-width: 1200px;
     margin: 0 auto;
+    /* Ger innehållet luft från sidans kanter. */
     padding: 0 20px
 }
-
 .primar-knapp,
 .sekundar-knapp {
     display: inline-block;
+    /* Ger knapparna utrymme runt texten och gör dem lättare att klicka på. */
     padding: 12px 22px;
     border: 1px solid #c5a878;
+    /* Gör färgbytet vid hovring mjukt. */
     transition: 0.3s;
 }
 
@@ -86,7 +91,14 @@ a {
     color: #ffffff;
     border-color: #c5a878;
 }
-/*Navigation*/
+.primar-knapp,
+.sekundar-knapp,
+.boka-knapp,
+.bokningskort {
+  /* border-radius gör hörnen rundade. */
+  border-radius: 8px;
+}
+/* Menyn högst upp på sidan. */
 .huvudmeny {
     background-color:  #ffffff;
     border-bottom: 1px solid #e7dfd2;
@@ -95,7 +107,9 @@ a {
 
 .meny-container {
     min-height: 85px;
+    /* Flex placerar menydelarna på samma rad. */
     display: flex;
+    /* align-items centrerar delarna på höjden. */
     align-items: center;
     justify-content: space-between;
     gap: 20px;
@@ -115,6 +129,7 @@ a {
     width: 100px;
     height: auto;
     display: block;
+   /* Justerar logotypens ljus och kontrast. */
    filter: contrast(1.25) brightness(1.15);
    padding: 4px;
    border-radius: 4px;
@@ -129,6 +144,7 @@ a {
   width: 70px;
   height: 70px;
   display: grid;
+  /* Centrerar innehållet både vågrätt och lodrätt. */
   place-items: center;
   border: 2px solid #c5a878;
   border-radius: 50%;
@@ -138,6 +154,7 @@ a {
   font-size: 42px;
   font-weight: bold;
   line-height: 1;
+  /* Ikonen behåller sin storlek i menyn. */
   flex-shrink: 0;
 }
 .meny {
@@ -162,13 +179,14 @@ a {
     color: #ffffff;
 }
 
-/*hero*/
+/* Startsida med bakgrundsbild och text. */
 .hero {
     min-height: 620px;
     display: flex;
     align-items: center;
+    /* Det mörka lagret gör texten lättare att läsa mot bilden. */
     background:
-        linear-gradient(rgba(44, 25, 12, 0.38), rgba(61, 45, 34, 0.60)),
+       linear-gradient(rgba(44, 25, 12, 0.15), rgba(44, 25, 12, 0.25)),
         url("../images/hotell.jpg") center/cover no-repeat;
     color: #fcfbf7;
 }
@@ -191,6 +209,9 @@ a {
 }
 .hero-knappar .primar-knapp,
 .hero-knappar .sekundar-knapp {
+    background: rgba(44, 25, 12, 0.65);
+    color: #ffffff;
+    border-color: #ffffff;
     padding: 9px 16px;
     font-size: 14px;
 }
@@ -201,7 +222,7 @@ a {
 }
 .hero-underrubrik {
     margin-bottom: 28px;
-    font-size: 22px;
+    font-size: 24px;
 }
 
 .hero h2 {
@@ -212,8 +233,9 @@ a {
     display: block;
 }
 
-/*Gemensamma selektioner */
+/* Gemensamma stilar för sidans sektioner. */
 .sektion {
+    /* Skapar luft ovanför och under innehållet. */
     padding: 80px 0;
 }
 .sektion-beige {
@@ -225,17 +247,21 @@ a {
     font-size: 42px;
 }
 
-/* Tjänster */
+/* Kort med hotellets tjänster. */
 .tjänster {
+    /* Grid ordnar tjänstekorten i kolumner. */
     display: grid;
+    /* 1fr betyder en lika stor del av den lediga ytan. */
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 .tjänstkort {
+    /* Regeln gäller varje kort som visar en tjänst. */
     background: #ffffff;
 }
 .tjänstkort img {
     height: 260px;
+    /* Fyller bildrutan utan att förvränga bilden. */
     object-fit: cover;
 }
 .tjänstkort-content {
@@ -246,29 +272,39 @@ a {
     margin-top: 0;
 }
 
-/* Erbjudanden */
+/* Kort med aktuella erbjudanden. */
 .erbjudanden {
     display:grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: 1fr;
     gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
 }
 .erbjudandekort {
+    display: grid;
+    /* Bilden får fast bredd och 1fr låter texten ta resten. */
+    grid-template-columns: 260px 1fr; 
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
     background: #ffffff;
     border: 1px solid #dfd4c2;
-}
-.erbjudandekort img.bild-hel {
-  height: 130px;
-  object-fit: contain;
+    border-radius: 12px;
+    /* Döljer innehåll som hamnar utanför kortets rundade hörn. */
+    overflow: hidden;
+    /* Ger kortet en diskret skugga. */
+    box-shadow: 0 4px 12px rgb(74, 56, 44, 0.08);
 }
 .erbjudande-content {
     padding: 20px;
 }
 .erbjudandekort img {
     width: 100%;
-    height: 180px;
+    height: 220px;
     object-fit: cover;
+    background-color: #eee6d8;
 }
-/*Bokningsalternativ */
+/* Alternativ för bokning. */
 .bokning {
     background: #352b23;
     text-align: center;
@@ -290,7 +326,7 @@ a {
     background:  #c5a878;
   color: #ffffff;
 }
- /* sidfot */
+ /* Sidfot med länkar och kontaktuppgifter. */
  .sidfot {
     padding: 60px 0 25px;
     background: #44352b;
@@ -322,12 +358,13 @@ a {
   font-size: 14px;
 }
 
-/* Om oss */
+/* Innehåll på sidan Om oss. */
 
 .om-oss-hero {
   min-height: 400px;
   display: flex;
   align-items: center;
+  /* Det mörka lagret gör texten lättare att läsa mot bilden. */
   background:
     linear-gradient(rgba(61, 45, 34, 0.45),
     rgba(61, 45, 34, 0.45)),
@@ -354,6 +391,7 @@ a {
 }
 
 .vardeord {
+  /* Visar hotellets värdeord i tre kolumner. */
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
@@ -362,9 +400,263 @@ a {
 }
 
 .vardeord div {
+  /* Väljer varje div, alltså varje värdeordskort. */
   padding: 25px;
   background: #eee6d8;
   font-family: Baskerville, Georgia, serif;
   font-size: 22px;
 }
 
+/* ==========================================
+   PERSON 4 – KONFERENS, ERBJUDANDEN, KONTAKT
+   ========================================== */
+
+/* Gemensam layout för mina tre sidor */
+.person4-sida {
+    width: min(1100px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 48px 0 80px;
+}
+
+/* Sektioner med luft och mjuka kort */
+.person4-sida > section {
+    background-color: #eee6d8;
+    border: 1px solid #dfd4c2;
+    border-radius: 12px;
+    padding: 36px;
+    margin-bottom: 28px;
+}
+
+/* Introduktionen får ljusare bakgrund */
+.person4-sida > section:first-child {
+    background-color: #f8f4ed;
+}
+
+/* Rubriker */
+.person4-sida h1 {
+    font-size: clamp(32px, 4vw, 50px);
+    color: #4a382c;
+    margin-top: 0;
+}
+
+.person4-sida h2 {
+    font-size: clamp(26px, 3vw, 34px);
+    color: #4a382c;
+    margin-top: 0;
+}
+
+.person4-sida h3 {
+    font-size: 24px;
+    color: #4a382c;
+}
+
+/* Brödtext */
+.person4-sida p,
+.person4-sida li {
+    line-height: 1.8;
+}
+
+.person4-sida p {
+    margin-bottom: 16px;
+}
+
+/* Formulär */
+.person4-sida form {
+    max-width: 800px;
+    margin: 24px auto;
+}
+
+.person4-sida fieldset {
+    border: 1px solid #d5c5ae;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 24px;
+    margin-bottom: 24px;
+    min-width: 0;
+}
+
+.person4-sida legend {
+    font-family: Baskerville, Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #4a382c;
+    padding: 0 10px;
+}
+
+/* Etiketter */
+.person4-sida label {
+    display: block;
+    font-weight: 600;
+    margin: 16px 0 6px;
+}
+
+/* Inmatningsfält */
+.person4-sida input:not([type="checkbox"]):not([type="radio"]),
+.person4-sida select,
+.person4-sida textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #b9aa95;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #4a382c;
+    font: inherit;
+}
+
+/* Textfält för längre meddelanden */
+.person4-sida textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Tydlig markering vid tangentbordsnavigering */
+.person4-sida input:focus-visible,
+.person4-sida select:focus-visible,
+.person4-sida textarea:focus-visible,
+.person4-sida button:focus-visible,
+.person4-sida a:focus-visible {
+    outline: 3px solid #82633e;
+    outline-offset: 3px;
+}
+
+/* Formulärknappar */
+.person4-sida button {
+    padding: 12px 22px;
+    margin: 8px 8px 8px 0;
+    border: 1px solid #c5a878;
+    border-radius: 8px;
+    background-color: #c5a878;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.person4-sida button:hover:not(:disabled) {
+    background-color: #4a382c;
+    border-color: #4a382c;
+}
+
+/* Rensa-knapp */
+.person4-sida button[type="reset"] {
+    background-color: transparent;
+    color: #4a382c;
+}
+
+/* Inaktiva demoknappar */
+.person4-sida button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Interna länkar */
+.person4-sida a {
+    color: #6b4829;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.person4-sida a:hover {
+    color: #a07843;
+}
+
+/* Anpassning för mindre skärmar */
+@media (max-width: 600px) {
+    .person4-sida {
+        width: calc(100% - 24px);
+        padding: 24px 0 48px;
+    }
+
+    .person4-sida > section {
+        padding: 20px;
+    }
+
+    .person4-sida fieldset {
+        padding: 16px;
+    }
+
+    .person4-sida button {
+        width: 100%;
+        margin-right: 0;
+    }
+}
+/* Konferensbild – Hotell Eden */
+.person4-konferensbild {
+    max-width: 1100px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+
+.person4-konferensbild img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.person4-konferensbild figcaption {
+    margin-top: 8px;
+    text-align: center;
+    font-size: 14px;
+    color: #4a382c;
+}
+/* Bilder på erbjudandesidan */
+.person4-erbjudandebild {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+/* Mindre bild för spaerbjudandet */
+.person4-spabild {
+    max-width: 350px;
+}
+/* Kontaktformulärets rutor */
+.kontakt-formular fieldset {
+    margin-bottom: 25px;
+    padding: 20px;
+    border: 1px solid #c5a878;
+    border-radius: 8px;
+}
+
+/* Rubriker inuti kontaktformulärets rutor */
+.kontakt-formular legend {
+    float: left;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 15px;
+    color: #4a382c;
+    font-weight: bold;
+}
+
+/* Samma rubrikfärg som övriga sidor */
+#kontakt-rubrik {
+    color: #4a382c;
+}
+/* Rubriker inuti konferensformulärets rutor */
+.konferens-formular legend {
+    float: left;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 15px;
+    color: #4a382c;
+    font-weight: bold;
+}
+/* Gör texten synlig när musen är över återställningsknappen */
+.person4-sida form button[type="reset"]:hover {
+    background-color: #4a382c;
+    color: #ffffff;
+    border-color: #4a382c;
+}
+/* Tydligare text på inaktiva demo-knappar */
+.person4-sida form button:disabled,
+.person4-sida form button:disabled:hover {
+    background-color: #c5a878;
+    color: #4a382c;
+    opacity: 1;
+    cursor: not-allowed;
+}
