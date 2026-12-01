@@ -180,16 +180,82 @@ a {
     color: #ffffff;
 }
 
-/* Startsida med bakgrundsbild och text. */
+/* Startsida med bildspel och text. */
 .hero {
     min-height: 620px;
     display: flex;
     align-items: center;
-    /* Det mörka lagret gör texten lättare att läsa mot bilden. */
-    background:
-       linear-gradient(rgba(44, 25, 12, 0.15), rgba(44, 25, 12, 0.25)),
-        url("../images/hotell.jpg") center/cover no-repeat;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #4a382c;
     color: #fcfbf7;
+}
+
+/* Lägger bildspelet bakom hero-texten. */
+.hero-bilder {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+/* Bilderna fyller ytan och tonas in och ut. */
+.hero-bilder img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    animation: hero-bildspel 18s infinite both;
+}
+
+/* Förskjuter bilderna så att de visas efter varandra. */
+.hero-bilder img:nth-child(2) {
+    animation-delay: 6s;
+}
+
+.hero-bilder img:nth-child(3) {
+    animation-delay: 12s;
+}
+
+/* Mörkar bilderna så att texten blir lättare att läsa. */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: linear-gradient(
+        rgba(44, 25, 12, 0.25),
+        rgba(44, 25, 12, 0.4)
+    );
+    pointer-events: none;
+}
+
+/* Håller rubrik och knappar ovanför bildlagret. */
+.hero > .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Styr när bilderna tonas in och ut. */
+@keyframes hero-bildspel {
+    0% { opacity: 0; }
+    4% { opacity: 1; }
+    29% { opacity: 1; }
+    33% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+/* Visar en stillbild om användaren föredrar mindre rörelse. */
+@media (prefers-reduced-motion: reduce) {
+    .hero-bilder img {
+        animation: none;
+    }
+
+    .hero-bilder img:first-child {
+        opacity: 1;
+    }
 }
 .hero-content {
     max-width: 700px;
