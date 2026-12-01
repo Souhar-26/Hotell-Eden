@@ -613,7 +613,10 @@ a {
     text-align: center;
  }
 
- .lojalitet-sektion #lojalitet-rubrik {
+.person4-sida #karleksweekend,
+.person4-sida #spapaket,
+.person4-sida #lojalitet-rubrik,
+.person4-sida #evenemang {
     scroll-margin-top: 25vh;
  }
 
