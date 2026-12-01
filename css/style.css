@@ -199,7 +199,7 @@ a {
     z-index: -1;
 }
 
-/* Bilderna fyller ytan och tonas in och ut. */
+/* Fem bilder visas i en 30-sekunders loop, sex sekunder per bild. */
 .hero-bilder img {
     position: absolute;
     inset: 0;
@@ -207,7 +207,7 @@ a {
     height: 100%;
     object-fit: cover;
     opacity: 0;
-    animation: hero-bildspel 18s infinite both;
+    animation: hero-bildspel 30s infinite both;
 }
 
 /* Förskjuter bilderna så att de visas efter varandra. */
@@ -225,6 +225,11 @@ a {
 
 .hero-bilder img:nth-child(5) {
     animation-delay: 24s;
+}
+
+/* Visar hela logotypen utan att beskära den. */
+.hero-bilder img:last-child {
+    object-fit: contain;
 }
 
 /* Mörkar bilderna så att 
@@ -247,12 +252,12 @@ texten blir lättare att läsa. */
     z-index: 1;
 }
 
-/* Styr när bilderna tonas in och ut. */
+/* Tonar in och ut varje bild under dess plats i bildspelet. */
 @keyframes hero-bildspel {
     0% { opacity: 0; }
-    4% { opacity: 1; }
-    29% { opacity: 1; }
-    33% { opacity: 0; }
+    2.4% { opacity: 1; }
+    18% { opacity: 1; }
+   20% { opacity: 0; }
     100% { opacity: 0; }
 }
 
@@ -295,6 +300,7 @@ texten blir lättare att läsa. */
     margin: 0 0 12px;
     font-family: Baskerville, Georgia, serif;
     font-size: 64px;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.8);
 }
 .hero-underrubrik {
     margin-bottom: 28px;
