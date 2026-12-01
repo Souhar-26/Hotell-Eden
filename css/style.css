@@ -219,7 +219,16 @@ a {
     animation-delay: 12s;
 }
 
-/* Mörkar bilderna så att texten blir lättare att läsa. */
+.hero-bilder img:nth-child(4) {
+    animation-delay: 18s;
+}
+
+.hero-bilder img:nth-child(5) {
+    animation-delay: 24s;
+}
+
+/* Mörkar bilderna så att 
+texten blir lättare att läsa. */
 .hero::before {
     content: "";
     position: absolute;
