@@ -234,14 +234,14 @@ a {
     display: block;
 }
 .intro-sektion {
-    padding: 44px 0;
+    padding: 48px 0 64px;
     background-color: #fcfbf7;
 }
 .intro-text {
     max-width: 760px;
     margin:  0 auto;
     color: #4a382c;
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     line-height: 1.8;
     text-align: center;
 }
@@ -607,6 +607,16 @@ a {
     object-fit: cover;
     border-radius: 12px;
 }
+ .person4-sida > .lojalitet-sektion {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+ }
+
+ .lojalitet-sektion #lojalitet-rubrik {
+    scroll-margin-top: 25vh;
+ }
 
 .person4-konferensbild figcaption {
     margin-top: 8px;
