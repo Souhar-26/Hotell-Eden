@@ -1,44 +1,125 @@
 <!DOCTYPE html>
-<html lang="sv">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hotellrum | Hotell Eden</title>
+<!-- Visar att dokumentet innehåller HTML5.-->
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+
+<html lang="sv"> <!--<Anger hemsidans huvudsakliga språk.-->
+
+
+<head> <!--Head anger information om webbsidan utan att synas som vanligt innehåll.-->
+ <link rel="Stylesheet" href="Hotell.css">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+</style>
+   <meta charset="utf-8">  <!--Används för att visa rätt teckenuppsättning för svenska tecken.-->
+    <title>Hotell rum</title> <!-- Sidans titel -->
 </head>
 
-<body>
-  <header class="huvudmeny">
-    <div class="container meny-container">
-      <a class="logotyp" href="index.html" rel="noopener noreferrer">
-        <img src="images/Logga.PNG" alt="Hotell Eden">
+<body> <!--Här finns hemsidans huvudinnehåll samt information som ska vara synlig i hemsidan.-->
+
+  <header class="huvudmeny"> <!--Här hittar man infromation som finns i hemsidans överdel, nedan hittar du huvudrubrik och brödtext. -->
+      
+   <div class="container meny-container">
+      <a class="logotyp" href="index.html" target="_blank" rel="noopener noreferrer">
+        <img src="Bilder-Eden/Logga.PNG" alt="Hotell Eden">
       </a>
 
       <nav aria-label="Huvudmeny">
         <ul class="meny">
-          <li><a href="index.html" rel="noopener noreferrer">Startsida</a></li>
-          <li><a href="hotellrum.html" rel="noopener noreferrer">Hotellrum</a></li>
-          <li><a href="restaurang.html" rel="noopener noreferrer">Restaurang</a></li>
-           <li><a href="spa.html" rel="noopener noreferrer">Spa</a></li>
-          <li><a href="konferens.html" rel="noopener noreferrer">Konferens</a></li>
-          <li><a href="erbjudande.html" rel="noopener noreferrer">Erbjudande</a></li>
-          <li><a href="om-oss.html" rel="noopener noreferrer">Om oss</a></li>
-          <li><a href="kontakt.html" rel="noopener noreferrer">Kontakt</a></li>
-          <li><a class="boka-knapp" href="hotellrum.html" rel="noopener noreferrer">Boka nu</a></li>
+          <li><a href="index.html" target="_blank" rel="noopener noreferrer">Startsida</a></li>
+          <li><a href="hotellrum.html" target="_blank" rel="noopener noreferrer">Hotellrum</a></li>
+          <li><a href="restaurang.html" target="_blank" rel="noopener noreferrer">Restaurang</a></li>
+           <li><a href="spa.html" target="_blank" rel="noopener noreferrer">Spa</a></li>
+          <li><a href="konferens.html" target="_blank" rel="noopener noreferrer">Konferens</a></li>
+          <li><a href="erbjudande.html" target="_blank" rel="noopener noreferrer">Erbjudande</a></li>
+          <li><a href="om-oss.html" target="_blank" rel="noopener noreferrer">Om oss</a></li>
+          <li><a href="kontakt.html" target="_blank" rel="noopener noreferrer">Kontakt</a></li>
+          <li><a class="boka-knapp" href="hotellrum.html" target="_blank" rel="noopener noreferrer">Boka nu</a></li>
         </ul>
       </nav>
     </div>
-  </header>
 
-  <main>
-    <section class="om-oss-hero">
-      <h1>Hotellrum</h1>
-    </section>
-  </main>
+    </header>
+
+<main> <!--Här hittar man sidans huvudinnehåll.-->
+  <h1> Hotell Eden| Hotellrum </h1>
+      <h2> <i>Komfort i varje detalj </i> </h2>
+       <p>Våra hotellrum är noggrant skapade för att erbjuda en vistelse innehållande både komfort och elegans. Här möts stilren inredning och noggrant utvalda detaljer 
+        för att skapa en atmosfär av avkoppling. Vårt mål är att du vaknar utvilad och kan njuta av lugnet medan vi tar hand om allt annat.</p>
+      
+      <p>En vistelse hos Hotell Eden är en vistelse bort från vardagen. </p>
+
+ <section> <!--Nedan har taggen section använts för att fördela olika hotellrum och därmed ge sidan en mer tydlig struktur.-->
+
+  <h2 id="Singelrum">Singelrum</h2> <!--Här har taggen id används för att skapa en fungerande knapp.-->
+
+  
+  <img src="Bilder-Eden/Singel.jpg" alt="En bild på en säng">
+  
+
+  <p>Ett elegant och bekvämt rum för dig som reser ensam. Här finns allt du behöver för en avkopplande vistelse.</p>
+  <p><b>Antal rum tillängliga:</b> 3.</p>
+  <p><b>Pris:</b><i> 3000kr/</i> per natt.</p>
+ </section>
+
+ <section>
+  <h2>Dubbelrum- Två enkelsängar.</h2>
+  
+  <img src="Bilder-Eden/Dubblerum.jpg" alt="En bild på en säng">
+  
+  <p>Ett stilrent rum som passar vänner eller kollegor som vill dela rum men sova separat.</p>
+  <p><b>Antal rum tillängliga:</b> 4.</p>
+  <p><b>Pris:</b><i> 3500kr/</i> per natt.</p>
+ </section>
+
+ <section>
+ <h2>Dubbelrum </h2>
+
+  <img src="Bilder-Eden/Pardubbel.jpg" alt="En bild på en säng">
+ 
+  <p>Ett rymligt och elegant rum med dubbelsäng, perfekt för par som söker komfort och avkoppling.</p>
+  <p><b>Antal rum tillängliga:</b> 3.</p>
+  <p><b>Pris:</b><i> 3500kr/</i> per natt.</p>
+ </section>
+
+<section>
+ <h2>Svit</h2>
+  
+  <img src="Bilder-Eden/Svit.jpg" alt="En bild på en säng">
+  <p> Vår mest exklusiva rumstyp med extra utrymme och en lyxig atmosfär för en vistelse utöver det vanliga.</p>
+  <p><b>Antal rum tillängliga:</b> 5.</p>
+  <p><b>Pris:</b><i> 6000kr/</i> per natt.</p>
+ 
+ </section>
+
+ <section>
+  <form> <!--Här finns hemsidans formulär-->
+    <h2>Boka din vistelse.</h2>
+    <div class="formulär">
+      <p>Välj Rumstyp: </p> <input type="text">
+        <nav>  <a href="#Singelrum"> Tillängliga Rum.</a> </nav> <!--Här finns en knapp som är kopplad till taggen id-->
+      <p>Välj Antal rum:</p> <input type="number">
+      <p>Välj Antal vuxna:</p> <input type="number">
+      <p>Ange Kampanjkod:</p>  <input type="text">
+      <p>Välj Ankomstdatum:</p> <input type="date"> <!-- Input används här för att kunna skapa en ruta med kalender, text, nummer och en submit knapp så att användarna kan fylla på infromation.-->
+      <p>Välj Avresedatum:</p> <input type="date">    
+     </div>
+
+  </form>
+ </section>
+
+ <section>
+ <form>
+  <div class="formulär" > 
+ <h2>Kontaktuppgifter:</h2>
+      <p>Namn:</p> <input type="text">
+      <p>Mail:</p> <input type="email">
+      <p>Telefon:</p> <input type="tel">
+      <input type="submit">
+  </div>
+ </form>
+</section>
+
+</main>
 
   <footer class="sidfot">
     <div class="container">
@@ -68,7 +149,7 @@
         </div>
 
         <div>
-          <h3>Snabblänkar</h3>
+                 <h3> Tillbaka till:</h3>
           <ul>
             <li><a href="hotellrum.html" target="_blank" rel="noopener noreferrer">Hotellrum</a></li>
             <li><a href="spa.html" target="_blank" rel="noopener noreferrer">Spa</a></li>
@@ -79,9 +160,20 @@
           </ul>
         </div>
       </div>
-
-      <p class="copyright">© 2026 Hotell Eden</p>
     </div>
+
+    <div class="copyright">
+      <p> © 2026 Hotell Eden</p>
+      </div>
+
   </footer>
+
 </body>
 </html>
+
+
+
+
+
+
+

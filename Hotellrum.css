@@ -1,0 +1,162 @@
+
+/*Hemsidans synliga innehåll*/
+body{
+    padding: 30px;
+    margin: 0;
+    background-color: #EDE5D8; 
+     }
+
+
+/*Huvudribrik*/ 
+h1{
+  font-size: 45px;
+  text-align: center;
+  color: #49382F ; 
+  font-family:"Baskerville";
+}
+
+h2{
+     font-size: 25px;
+     text-align: center;
+     color: #49382F;
+     font-family:"Baskerville";
+}
+
+h3{  
+     color: #49382F;
+     font-family:"Baskerville";
+
+}
+
+p{
+     text-align: center;
+     line-height: 1.7;
+     max-width: 1260px;
+     color: #49382F;
+     font-family: "Nunito Sans";
+}
+
+.formulär p{
+     text-align: center;
+     margin: 6px;
+}
+.formulär input{
+     padding: 13px;
+     margin-bottom: 5px;
+}
+.formulär{
+     padding: 15px;
+     margin-bottom: 10px;
+     text-align: center;
+}
+
+/* Här finns koding relaterad till knapp utseendet */
+nav a{ 
+    color:#49382F; 
+    font-size: 14px;
+    font-family: "Nunito Sans" ;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/*När muspekaren hålls över länkarna syns hover effekten och även understrykning.*/
+nav a:hover {
+    color:rgba(210, 105, 30, 0.579);
+    text-decoration: none;
+
+}
+
+nav a {
+     background-color:#d6c1a3aa ;
+     padding: 10px;
+     border-radius: 4px;
+     text-decoration: none;
+     
+    
+}
+nav {
+     margin-top: 30px;    
+     margin-bottom: 30px; 
+ 
+ }
+
+ /* Tar bort punktform från listan  */
+nav ul{
+    list-style: none;
+    display: flex; 
+    gap: 30px; 
+    justify-content: center;
+     } 
+
+
+
+
+section{
+    background-color:#F7F4EE;
+    border-radius: 19px; 
+    max-width: 1300px;
+    
+
+
+ }
+ section img{
+  width: 500px;
+  height: 400px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto; 
+
+  }
+
+  
+  footer{
+     background-color: #F7F4EE;
+  }
+
+  .sidfot p{
+   text-align: left;
+   font-size: 15px;
+   
+  }
+
+  .sidfot ul {
+    list-style: none;
+    gap: 20px; 
+    justify-content: left;
+
+  }
+  .sidfot li{
+     background-color:#d6c1a3aa ;
+     padding: 6px;
+     border-radius: 4px;
+     margin-bottom: 10px;
+  }
+
+  .sidfot a{
+    color:#49382F; 
+    font-size: 14px;
+    font-family: "Nunito Sans" ;
+    font-weight: bold;
+    text-align: left;
+    text-decoration: none;
+  }
+  .sidfot a:hover{
+    color:rgba(210, 105, 30, 0.579);
+    text-decoration: none;
+  }
+
+  .container{
+  padding: 30px;
+  }
+
+  .sidfot-grid{
+     display: flex;
+     gap:30px;
+     border-radius: 10px; 
+  }
+
+.copyright p{
+text-align: center;
+border-top:1px solid #49382f6c;
+  }
