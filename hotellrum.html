@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<!-- Visar att dokumentet innehåller HTML5.-->
+
+
+<html lang="sv"> <!--<Anger hemsidans huvudsakliga språk.-->
+
+<head><!--Head anger information om webbsidan utan att synas som vanligt innehåll.-->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotellrum | Hotell Eden</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Hotellrum.css">
+</head> 
+
+
+<body> <!--Här finns hemsidans huvudinnehåll samt information som ska vara synlig i hemsidan.-->
+
+  <header class="huvudmeny"> <!-- Här hittar man information som finns i hemsidans över del, nedan hittar du sidans huvudrubrik och brödtext
+      med en kort beskrivning om hemsidans innehåll samt en navigations meny.-->
+
+    <div class="container meny-container">
+      <a class="logotyp" href="index.html">
+        <img src="Bilder-Eden/Logga.PNG" alt="Hotell Eden">
+      </a>
+
+      <nav aria-label="Huvudmeny">
+        <ul class="meny">
+          <li><a href="index.html">Startsida</a></li>
+          <li><a href="hotellrum.html">Hotellrum</a></li>
+          <li><a href="restaurang.html">Restaurang</a></li>
+           <li><a href="spa.html">Spa</a></li>
+          <li><a href="konferens.html">Konferens</a></li>
+          <li><a href="erbjudande.html">Erbjudande</a></li>
+          <li><a href="om-oss.html">Om oss</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a class="boka-knapp" href="hotellrum.html">Boka nu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<main> <!--Här hittar man sidans huvudinnehåll.-->
+  <h1> Hotell Eden| Hotellrum </h1>
+      <h2> <i>Komfort i varje detalj </i> </h2>
+       <p>Våra hotellrum är noggrant skapade för att erbjuda en vistelse innehållande både komfort och elegans. Här möts stilren inredning och noggrant utvalda detaljer 
+        för att skapa en atmosfär av avkoppling. Vårt mål är att du vaknar utvilad och kan njuta av lugnet medan vi tar hand om allt annat.</p>
+      
+      <p>En vistelse hos Hotell Eden är en vistelse bort från vardagen. </p>
+
+ <section> <!--Nedan har taggen section använts för att fördela olika hotellrum och därmed ge sidan en mer tydlig struktur.-->
+
+  <h2 id="Singelrum">Singelrum</h2> <!--Här har taggen id används för att skapa en fungerande knapp.-->
+
+  
+  <img src="Bilder-Eden/Singel.jpg" alt="En bild på en säng">
+  
+
+  <p>Ett elegant och bekvämt rum för dig som reser ensam. Här finns allt du behöver för en avkopplande vistelse.</p>
+  <p><b>Antal rum tillängliga:</b> 3.</p>
+  <p><b>Pris:</b><i> 3000kr/</i> per natt.</p>
+ </section>
+
+ <section>
+  <h2>Dubbelrum- Två enkelsängar.</h2>
+  
+  <img src="Bilder-Eden/Dubblerum.jpg" alt="En bild på en säng">
+  
+  <p>Ett stilrent rum som passar vänner eller kollegor som vill dela rum men sova separat.</p>
+  <p><b>Antal rum tillängliga:</b> 4.</p>
+  <p><b>Pris:</b><i> 3500kr/</i> per natt.</p>
+ </section>
+
+ <section>
+ <h2>Dubbelrum </h2>
+
+  <img src="Bilder-Eden/Pardubbel.jpg" alt="En bild på en säng">
+ 
+  <p>Ett rymligt och elegant rum med dubbelsäng, perfekt för par som söker komfort och avkoppling.</p>
+  <p><b>Antal rum tillängliga:</b> 3.</p>
+  <p><b>Pris:</b><i> 3500kr/</i> per natt.</p>
+ </section>
+
+<section>
+ <h2>Svit</h2>
+  
+  <img src="Bilder-Eden/Svit.jpg" alt="En bild på en säng">
+  <p> Vår mest exklusiva rumstyp med extra utrymme och en lyxig atmosfär för en vistelse utöver det vanliga.</p>
+  <p><b>Antal rum tillängliga:</b> 5.</p>
+  <p><b>Pris:</b><i> 6000kr/</i> per natt.</p>
+ 
+ </section>
+
+ <section>
+  <form> <!--Nedan finns hemsidans formulärer.-->
+    <h2>Boka din vistelse.</h2>
+    <div class="formulär">
+      <p>Välj Rumstyp: </p> <input type="text">
+        <nav>  <a href="#Singelrum"> Tillängliga Rum.</a> </nav> <!--Här finns en knapp som är kopplad till taggen id-->
+      <p>Välj Antal rum:</p> <input type="number">
+      <p>Välj Antal vuxna:</p> <input type="number">
+      <p>Ange Kampanjkod:</p>  <input type="text">
+      <p>Välj Ankomstdatum:</p> <input type="date"> <!-- Input används här för att kunna skapa en ruta med kalender, text, nummer och en submit knapp så att användarna kan fylla på infromation.-->
+      <p>Välj Avresedatum:</p> <input type="date">    
+     </div>
+
+  </form>
+ </section>
+
+ <section>
+ <form>
+  <div class="formulär" > 
+ <h2>Kontaktuppgifter:</h2>
+      <p>Namn:</p> <input type="text">
+      <p>Mail:</p> <input type="email">
+      <p>Telefon:</p> <input type="tel">
+      <input type="submit">
+  </div>
+ </form>
+</section>
+
+</main>
+
+    <footer class="sidfot"> <!--Nedan finns all information om webbplatsens sidofot-->
+    <div class="container">
+      <div class="sidfot-grid">
+        <div>
+          <h3>Hotell Eden</h3>
+          <p>En hotellupplevelse där historia möter modern lyx sedan 1953.</p>
+        </div>
+
+        <div>
+          <h3>Kontakt</h3>
+          <p>
+            Adress: Hotellgatan 1<br>
+            831 00 Stockholm<br>
+            Telefon: 063-123 45 67<br>
+            E-post: info@hotelleden.com
+          </p>
+        </div>
+
+        <div>
+          <h3>Öppettider</h3>
+          <p>
+            Receptionen: 24 timmar<br>
+            Restaurangen: 10.00–22.00<br>
+            Spa: 10.00–22.00
+          </p>
+        </div>
+
+        <div>
+          <h3>Snabblänkar</h3>
+          <ul>
+            <li><a href="hotellrum.html">Hotellrum</a></li>
+            <li><a href="spa.html">Spa</a></li>
+            <li><a href="resturang.html">Restaurang</a></li>
+            <li><a href="konferens.html">Konferens</a></li>
+            <li><a href="erbjudande.html">Erbjudanden</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">© 2026 Hotell Eden</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
