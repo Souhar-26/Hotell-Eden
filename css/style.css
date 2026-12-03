@@ -549,6 +549,17 @@ texten blir lättare att läsa. */
     padding-left: 30px;
     padding-right: 30px;
 }
+.huvudmeny {
+    padding: 4px 0;
+}
+
+.meny-container {
+    min-height: 70px;
+}
+
+.logotyp img {
+    width: 130px;
+}
 
 /* ==========================================
    PERSON 4 – KONFERENS, ERBJUDANDEN, KONTAKT
