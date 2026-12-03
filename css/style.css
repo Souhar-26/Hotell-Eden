@@ -275,13 +275,18 @@ a {
     object-fit: contain;
 }
 
-/* Mörkar bilderna men inte logotypen som ligger sist så att 
+/* Mörkar bilderna så att 
 texten blir lättare att läsa. */
 .hero::before {
-    content: none;
-}
-.hero-bilder img:not(:last-child) {
-    filter: brightness(0.8);
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: linear-gradient(
+        rgba(44, 25, 12, 0.25),
+        rgba(44, 25, 12, 0.4)
+    );
+    pointer-events: none;
 }
 
 /* Håller rubrik och knappar ovanför bildlagret. */
