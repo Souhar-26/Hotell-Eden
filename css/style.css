@@ -91,7 +91,7 @@ a {
 .hero-knappar .primar-knapp:hover,
 .hero-knappar .sekundar-knapp:hover {
     background: #c5a878;
-    color: #ffffff;
+    color: #211914;
     border-color: #c5a878;
 }
 .primar-knapp,
@@ -100,6 +100,26 @@ a {
 .bokningskort {
   /* border-radius gör hörnen rundade. */
   border-radius: 8px;
+}
+
+.startsida .tjänstkort .primar-knapp,
+.startsida .erbjudandekort .sekundar-knapp,
+.startsida .bokningsalternativ .bokningskort,
+.startsida .boka-knapp,
+.om-oss-sida .boka-knapp {
+    background: #c5a878;
+    color: #211914;
+    border-color: #eee6d8;
+}
+
+.startsida .tjänstkort .primar-knapp:hover,
+.startsida .erbjudandekort .sekundar-knapp:hover,
+.startsida .bokningsalternativ .bokningskort:hover,
+.startsida .boka-knapp:hover,
+.om-oss-sida .boka-knapp:hover {
+    background: #4a382c;
+    color: #ffffff;
+    border-color: #4a382c;
 }
 /* Menyn högst upp på sidan. */
 .huvudmeny {
