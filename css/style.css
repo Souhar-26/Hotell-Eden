@@ -895,3 +895,17 @@ img,
     viewport: document.documentElement.clientWidth,
     sidansBredd: document.documentElement.scrollWidth
 })
+@media (max-width: 800px) {
+    .om-oss-innehall {
+        grid-template-columns: 1fr;
+    }
+
+    .om-oss-bild {
+        height: auto;
+        max-height: 450px;
+    }
+
+    .vardeord {
+        grid-template-columns: 1fr;
+    }
+}
