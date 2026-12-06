@@ -890,3 +890,8 @@ img,
         grid-template-columns: 1fr;
     }
 }
+
+({
+    viewport: document.documentElement.clientWidth,
+    sidansBredd: document.documentElement.scrollWidth
+})
