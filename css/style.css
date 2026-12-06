@@ -891,10 +891,6 @@ img,
     }
 }
 
-({
-    viewport: document.documentElement.clientWidth,
-    sidansBredd: document.documentElement.scrollWidth
-})
 @media (max-width: 800px) {
     .om-oss-innehall {
         grid-template-columns: 1fr;
