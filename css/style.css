@@ -272,7 +272,7 @@ a {
 
 /* Visar hela logotypen utan att beskära den. */
 .hero-bilder img:last-child {
-    object-fit: contain;
+    object-fit: cover;
 }
 
 .hero::before {
