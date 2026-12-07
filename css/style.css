@@ -270,11 +270,6 @@ a {
     animation-delay: 24s;
 }
 
-/* Visar hela logotypen utan att beskära den. */
-.hero-bilder img:last-child {
-    object-fit: cover;
-}
-
 .hero::before {
     content: none;
 }
