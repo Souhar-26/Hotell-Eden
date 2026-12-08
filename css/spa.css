@@ -4,8 +4,8 @@
 .spa-hero {
  background-image:
   linear-gradient(
-  rgba(255, 250, 242, 0.20),
-  rgba(255, 250, 242, 0.20)
+  rgba(0, 0, 0, 0.18),
+  rgba(0, 0, 0, 0.18)
   ),
   url("../images/spa-ny.jpg");
 
@@ -31,7 +31,7 @@
   font-family: Baskerville, Georgia, serif;
   font-size: 60px;
   text-align: center;
-  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+  text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.8);
   transform: translateY(30px);
 }
 
