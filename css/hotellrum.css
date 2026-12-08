@@ -43,16 +43,7 @@ body {
     font-size: 17px;
     font-weight: 700;
 }
-.logotyp {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-family: Baskerville, Georgia, serif;
-    font-size: 28px;
-    font-weight: bold;
-    color: #1f1711;
-    text-decoration: none;
-}
+/* Kodning som gäller logotypen */
 .logotyp img {
     width: 150px;
     height: auto;
@@ -62,12 +53,6 @@ body {
    drop-shadow(0 0 0.6px #2f231c);
    padding: 4px;
    border-radius: 4px;
-}
-.logotyp {
-    font-family: Baskerville, Georgia, serif;
-    font-size: 28px;
-    font-weight: bold;
-    color: #2a211c;
 }
 
 .huvudmeny .logotyp img{
