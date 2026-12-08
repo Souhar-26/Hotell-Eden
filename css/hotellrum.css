@@ -224,7 +224,7 @@ h1{
 }
 
 h2{
-     font-size: clamp(1.5rem, 5vw, 2.625rem);
+     font-size: 40px;
      line-height: 1.2;
      text-align: center;
      color: #49382F;
@@ -248,6 +248,7 @@ p{
      max-width: 1300px;
      color: #49382F;
      font-family: "Nunito Sans";
+     font-size: 15px;
 }
 
 
