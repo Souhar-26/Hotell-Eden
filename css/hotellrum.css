@@ -329,6 +329,10 @@ form{
      padding: 20px;
      text-align: center;
 }
+form nav{
+     text-align: center;
+     padding-bottom: 30px;
+}
 
 /* Här finns all koding relaterad till sidfoten */
 
