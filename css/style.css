@@ -255,7 +255,25 @@ a {
 }
 
 .startsida .hero-bilder img:first-child {
-    filter: brightness(0.72) sepia(0.18) saturate(0.9);
+    filter: brightness(0.9) sepia(0.18) saturate(0.9);
+}
+
+.hero-bilder::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.18);
+    opacity: 0;
+    animation: hero-forsta-bild-overlay 30s infinite both;
+}
+
+@keyframes hero-forsta-bild-overlay {
+    0% { opacity: 0; }
+    2.4% { opacity: 1; }
+    18% { opacity: 1; }
+    20% { opacity: 0; }
+    100% { opacity: 0; }
 }
 
 /* Förskjuter bilderna så att de visas efter varandra. */
@@ -301,6 +319,11 @@ a {
     }
 
     .hero-bilder img:first-child {
+        opacity: 1;
+    }
+
+    .hero-bilder::after {
+        animation: none;
         opacity: 1;
     }
 }
@@ -492,8 +515,8 @@ a {
   align-items: center;
   /* Det mörka lagret gör texten lättare att läsa mot bilden. */
   background:
-    linear-gradient(rgba(61, 45, 34, 0.45),
-    rgba(61, 45, 34, 0.45)),
+    linear-gradient(rgba(0, 0, 0, 0.18),
+    rgba(0, 0, 0, 0.18)),
     url("../images/hero.jpg") center/cover no-repeat;
   color: #ffffff;
   text-align: center;
@@ -502,6 +525,7 @@ a {
 .om-oss-hero h1 {
   width: 100%;
   font-size: 52px;
+  text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.8);
 }
 
 .om-oss-innehall {
