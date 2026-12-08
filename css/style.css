@@ -526,7 +526,7 @@ a {
 /* Innehåll på sidan Om oss. */
 
 .om-oss-hero {
-  min-height: 400px;
+  min-height: 480px;
   display: flex;
   align-items: center;
   /* Det mörka lagret gör texten lättare att läsa mot bilden. */
