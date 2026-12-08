@@ -251,7 +251,7 @@ a {
     object-fit: cover;
     opacity: 0;
     animation: hero-bildspel 30s infinite both;
-    filter: brightness(0.7) sepia(0.18) saturate(0.9);
+    filter: brightness(0.9) sepia(0.18) saturate(0.9);
 }
 
 /* Förskjuter bilderna så att de visas efter varandra. */
