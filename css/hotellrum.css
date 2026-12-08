@@ -133,6 +133,11 @@ nav {
     .meny a {
         font-size: 15px;
     }
+
+    .sidfot-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
 }
 
 /* Sidans herobild */
@@ -336,17 +341,17 @@ form nav{
 
 /* Här finns all koding relaterad till sidfoten */
 
-  .sidfot {
-    padding: 60px 0 25px;
-    background: #44352b;
-    color: #ffffff;
-  }
+.sidfot {
+  padding: 30px 0 16px;
+  background: #44352b;
+  color: #ffffff;
+}
 
-  .sidfot-grid{
-     display: grid;
-     grid-template-columns: repeat(4,1fr);
-     gap: 35px;
-  }
+.sidfot-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
 
 .container{  /* .container används för att justera sidfotens innehåll och behåll det centrerad*/
      max-width: 1200px;
@@ -354,47 +359,52 @@ form nav{
      padding: 0 20px;
 }
 
-  .sidfot h3{
-   color: #c5a878;
-   margin-top: 0;
-   font-weight: bold;
-   font-size: 19px;
-   
-  }
+.sidfot h3 {
+  color: #c5a878;
+  margin: 0 0 8px;
+  font-weight: bold;
+  font-size: 18px;
+}
 
-  .sidfot p{
- font-size: 17px;
- color: #ffffff;
- text-align: left;
- max-width: none;
- line-height: 1.6;
-  }
+.sidfot p {
+  font-size: 15px;
+  color: #ffffff;
+  text-align: left;
+  max-width: none;
+  line-height: 1.45;
+  margin: 0;
+}
 
-  .sidfot ul {
-     padding: 0;
-    list-style: none; 
-  }
+.sidfot ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
 
-  .sidfot li{
-     padding: 0;
-     margin-bottom: 8px;
-  }
+.sidfot li {
+  padding: 0;
+  margin-bottom: 4px;
+}
 
-  .sidfot a{
-    color:#ffffff; 
-    font-size: 17px;
-    font-family: "Nunito Sans";
-    text-decoration: none;
+.sidfot a {
+  color: #ffffff;
+  font-size: 15px;
+  font-family: "Nunito Sans";
+  line-height: 1.45;
+  text-decoration: none;
+}
 
-  }
-  .sidfot a:hover{
-    color:#c5a878;
-  }
-
-.copyright {
+.sidfot .copyright {
   text-align: center;
-  font-size: 14px;
+  font-size: 13px;
   border-top: 1px solid #67584a;
-  margin-top: 40px;
-  padding-top: 20px;
+  margin: 18px 0 0;
+  padding-top: 10px;
+}
+
+@media (max-width: 700px) {
+  .sidfot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
 }

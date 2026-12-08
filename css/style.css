@@ -482,34 +482,45 @@ a {
 }
  /* Sidfot med länkar och kontaktuppgifter. */
  .sidfot {
-    padding: 60px 0 25px;
+    padding: 30px 0 16px;
     background: #44352b;
     color: #ffffff;
  }
  .sidfot-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 35px;
+    gap: 20px;
  }
  .sidfot  h3 {
     color:  #c5a878;
-    margin-top: 0;
+    margin: 0 0 8px;
+    font-size: 18px;
  }
  .sidfot ul {
     padding: 0;
+    margin: 0;
     list-style: none;
  }
  .sidfot li {
-    margin-bottom: 8px;
+    margin-bottom: 4px;
+ }
+ .sidfot p,
+ .sidfot a {
+    font-size: 15px;
+    line-height: 1.45;
+ }
+ .sidfot p {
+    margin: 0;
  }
  .sidfot a:hover {
     color:  #c5a878;
- }.copyright {
+ }
+ .sidfot .copyright {
   border-top: 1px solid #67584a;
-  margin-top: 40px;
-  padding-top: 20px;
+  margin: 18px 0 0;
+  padding-top: 10px;
   text-align: center;
-  font-size: 14px;
+  font-size: 13px;
 }
 
 /* Innehåll på sidan Om oss. */
@@ -959,9 +970,13 @@ img,
 /* Anpassa minikort och knappar på smalare skärmar */
 @media (max-width: 700px) {
     .tjänster,
-    .bokningsalternativ,
-    .sidfot-grid {
+    .bokningsalternativ {
         grid-template-columns: 1fr;
+    }
+
+    .sidfot-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
     }
 
     .hero {
