@@ -104,6 +104,7 @@ nav {
     background-color: #4a382c;
     color: #ffffff; } 
 
+/* Anpassning för laptop samt surfplatta */
 @media (max-width: 1100px) {
     .meny-container {
         align-items: flex-start;
