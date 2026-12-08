@@ -466,6 +466,7 @@ a {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding-top: 0;
     min-height: 50vh;
 }
 .bokning > .container {
