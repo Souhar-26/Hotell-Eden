@@ -24,11 +24,19 @@ body {
 /* Menyn högst upp på sidan. */
 
 .meny-container {
-    min-height: 85px;
+    min-height: 60px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
+}
+
+.huvudmeny .meny-container {
+    box-sizing: border-box;
+    max-width: none;
+    width: 100%;
+    padding-left: 30px;
+    padding-right: 30px;
 }
 
 .meny a {
@@ -63,7 +71,8 @@ body {
 }
 
 .huvudmeny .logotyp img{
-     width: 120px;
+     box-sizing: border-box;
+     width: 130px;
 }
 
 /* Här finns koding relaterad till Navigations menyn */
@@ -82,13 +91,12 @@ nav a:hover {
 }
 nav a {
 
-     padding: 10px;
+    padding: 0;
      text-decoration: none;
      font-size:17px;      
 }
 nav {
-     margin-top: 30px;    
-     margin-bottom: 30px; 
+     margin: 0;
  }
 
 .meny {
@@ -110,6 +118,22 @@ nav {
 .meny li:last-child a:hover {
     background-color: #4a382c;
     color: #ffffff; } 
+
+@media (max-width: 1100px) {
+    .meny-container {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .meny {
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
+    .meny a {
+        font-size: 15px;
+    }
+}
 
 /* Sidans herobild */
 .herobild{
@@ -156,20 +180,24 @@ nav {
 
 /*Hemsidans olika rubriker */ 
 h1{
-  font-size: 45px;
+  font-size: clamp(2.25rem, 9vw, 4rem);
+  line-height: 1.2;
   text-align: center;
   color:#ffffff ; 
   font-family:"Baskerville";
 }
 
 h2{
-     font-size: 30px;
+     font-size: clamp(1.5rem, 5vw, 2.625rem);
+     line-height: 1.2;
      text-align: center;
      color: #49382F;
      font-family:"Baskerville";
 }
 
 h3{  
+     font-size: clamp(1.25rem, 3vw, 1.75rem);
+     line-height: 1.2;
      color:#c5a878;
      font-family:"Baskerville", "Georgia", "serif";
      text-align:left;
@@ -178,6 +206,7 @@ h3{
 }
 
 p{
+     font-size: clamp(1rem, 2.3vw, 1.2rem);
      text-align: center;
      line-height: 1.7;
      max-width: 1300px;
