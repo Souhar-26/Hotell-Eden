@@ -501,19 +501,19 @@ a {
    gap: 24px;
  }
  .sidfot-grid > div {
-   text-align: center;
+   text-align: left;
  }
  .sidfot  h3 {
     color:  #c5a878;
    margin: 0 0 8px;
    font-size: 18px;
-   text-align: center;
+   text-align: left;
  }
  .sidfot p {
    font-size: 16px;
    line-height: 1.5;
     margin: 0;
-   text-align: center;
+   text-align: left;
  }
  .sidfot .copyright {
   border-top: 1px solid #67584a;
