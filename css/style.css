@@ -624,26 +624,24 @@ a {
 .person4-sida > .konferens-hero {
     width: 100vw;
     max-width: none;
-    min-height: 420px;
+    min-height: 480px;
     margin: -48px 0 28px calc(50% - 50vw);
-    padding: 0;
+    padding: 35px;
     border: 0;
     border-radius: 0;
+    box-sizing: border-box;
     background: transparent;
 }
 
 .person4-sida > .konferens-hero .hero-bilder img {
     opacity: 1;
     animation: none;
+    filter: none;
 }
 
-.person4-sida > .konferens-hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    background: rgba(25, 16, 10, 0.28);
-    pointer-events: none;
+.person4-sida > .konferens-hero .hero-bilder::after {
+    opacity: 1;
+    animation: none;
 }
 
 .person4-sida > .konferens-hero h1 {
