@@ -576,8 +576,7 @@ a {
     background-color: #f8f4ed;
 }
 
-.person4-sida > .konferens-hero,
-.person4-sida > .erbjudande-hero {
+.person4-sida > .konferens-hero {
     width: 100vw;
     max-width: none;
     min-height: 420px;
@@ -588,14 +587,12 @@ a {
     background: transparent;
 }
 
-.person4-sida > .konferens-hero .hero-bilder img,
-.person4-sida > .erbjudande-hero .hero-bilder img {
+.person4-sida > .konferens-hero .hero-bilder img {
     opacity: 1;
     animation: none;
 }
 
-.person4-sida > .konferens-hero::before,
-.person4-sida > .erbjudande-hero::before {
+.person4-sida > .konferens-hero::before {
     content: "";
     position: absolute;
     inset: 0;
@@ -604,39 +601,20 @@ a {
     pointer-events: none;
 }
 
-.person4-sida > .konferens-hero h1,
-.person4-sida > .erbjudande-hero h1 {
+.person4-sida > .konferens-hero h1 {
     color: #ffffff;
     font-family: Baskerville, Georgia, serif;
     font-size: clamp(40px, 6vw, 64px);
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
 }
 
-.person4-sida > .konferens-hero .hero-underrubrik,
-.person4-sida > .erbjudande-hero .hero-underrubrik {
+.person4-sida > .konferens-hero .hero-underrubrik {
     color: #ffffff;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
 }
 
-.person4-sida > .konferens-hero .hero-knappar a,
-.person4-sida > .erbjudande-hero .hero-knappar a {
+.person4-sida > .konferens-hero .hero-knappar a {
     text-decoration: none;
-}
-
-.person4-sida > .erbjudande-hero .hero-bilder img {
-    object-position: center top;
-}
-
-.person4-sida > .erbjudande-hero .hero-underrubrik {
-    margin-bottom: 12px;
-}
-
-.person4-sida > .erbjudande-hero .erbjudande-hero-beskrivning {
-    max-width: 650px;
-    margin: 0 auto;
-    font-size: clamp(16px, 1.6vw, 20px);
-    line-height: 1.55;
-    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
 }
 
 .person4-sida > .konferens-intro {
