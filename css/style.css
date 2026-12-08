@@ -460,7 +460,7 @@ a {
 }
 /* Alternativ för bokning. */
 .bokning {
-    background: #352b23;
+    background: #eee6d8;
     text-align: center;
 }
 .bokningsalternativ {
@@ -468,7 +468,7 @@ a {
     grid-template-columns: repeat(4, 1fr);
 }
 .bokning .sektion-rubrik {
-  color: #c5a878;
+  color: #4a382c;
 }
 .bokningskort {
     padding: 25px 15px;
