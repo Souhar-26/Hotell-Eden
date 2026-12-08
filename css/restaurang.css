@@ -127,28 +127,44 @@
 }
 
 
+
 /* Restaurang – bokningsformulär */
 
-/* Rubrik */
+/* Bokningssektion */
+.restaurang-bokning {
+  width: calc(100% - 40px);
+  max-width: 810px;
+  margin: 30px auto 50px;
+  padding: 30px;
+  background-color: #f8f4ed;
+  border-left: 3px solid #c5a878;
+  border-radius: 0;
+  box-sizing: border-box;
+}
+
+/* Bokningsrubrik */
 .restaurang-bokning h2 {
   text-align: center;
   font-family: Baskerville, Georgia, serif;
-  font-size: 42px;
+  font-size: 32px;
   font-weight: normal;
-  margin-bottom: 32px;
+  color: #4a382c;
+  margin: 0 0 30px;
 }
 
-/* Formulär */
+/* Bokningsformulär */
 .restaurang-bokning form {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  width: 100%;
   max-width: 500px;
   margin: 0 auto;
 }
 
 /* Etiketter */
 .restaurang-bokning label {
+  display: block;
   font-family: "Nunito Sans", Arial, sans-serif;
   color: #4a382c;
 }
@@ -156,34 +172,48 @@
 /* Inmatningsfält */
 .restaurang-bokning input,
 .restaurang-bokning textarea {
+  display: block;
   width: 100%;
-  padding: 10px;
-  box-sizing:border-box;
-  border: 1px solid #000000;
-  border-radius: 2px;
+  min-width: 0;
+  padding: 10px 14px;
+  box-sizing: border-box;
   background-color: #ffffff;
+  border: 1px solid #b8afa3;
+  border-radius: 5px;
   color: #4a382c;
   font: inherit;
 }
 
 /* Höjd på inmatningsfält */
 .restaurang-bokning input {
-  height: 36px;
-  padding: 6px 10px;
+  min-height: 46px;
 }
 
+/* Meddelandefält */
+.restaurang-bokning textarea {
+  min-height: 120px;
+  resize: vertical;
+}
 
+/* Fokus på inmatningsfält */
+.restaurang-bokning input:focus-visible,
+.restaurang-bokning textarea:focus-visible {
+  outline: 2px solid #9a7951;
+  outline-offset: 2px;
+}
 
 /* Bokningsknapp */
 .restaurang-bokning button {
   width: 100%;
-  padding: 12px 22px;
+  padding: 15px 20px;
   background-color: #c5a878;
   color: #ffffff;
   border: 1px solid #c5a878;
-  font: inherit;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
   cursor: pointer;
-  transition: 0.3s;
+  transition: background-color 0.3s;
 }
 
 /* Knapp vid hover */
@@ -192,6 +222,10 @@
   border-color: #4a382c;
 }
 
+/* Knapp vid tangentbordsfokus */
+.restaurang-bokning button:focus-visible {
+  outline: 2px solid #4a382c;
+  outline-offset: 3px;
 .restaurang-bokning {
   padding-bottom: 80px;
 }
