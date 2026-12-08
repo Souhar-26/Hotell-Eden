@@ -594,6 +594,8 @@ a {
 
 .person4-sida > .konferens-hero h1 {
     color: #ffffff;
+    font-family: Baskerville, Georgia, serif;
+    font-size: clamp(40px, 6vw, 64px);
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
 }
 
