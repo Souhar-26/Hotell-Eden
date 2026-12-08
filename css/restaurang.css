@@ -226,6 +226,7 @@
 .restaurang-bokning button:focus-visible {
   outline: 2px solid #4a382c;
   outline-offset: 3px;
+ } 
 .restaurang-bokning {
   padding-bottom: 80px;
 }
