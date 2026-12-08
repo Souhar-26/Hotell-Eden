@@ -491,36 +491,36 @@ a {
 }
  /* Sidfot med länkar och kontaktuppgifter. */
  .sidfot {
-   padding: 22px 0 12px;
+   padding: 24px 0 14px;
     background: #352b23;
     color: #ffffff;
  }
  .sidfot-grid {
     display: grid;
    grid-template-columns: repeat(3, 1fr);
-   gap: 16px;
+   gap: 24px;
  }
  .sidfot-grid > div {
    text-align: center;
  }
  .sidfot  h3 {
     color:  #c5a878;
-   margin: 0 0 6px;
-   font-size: 16px;
+   margin: 0 0 8px;
+   font-size: 18px;
    text-align: center;
  }
  .sidfot p {
-   font-size: 14px;
-   line-height: 1.4;
+   font-size: 16px;
+   line-height: 1.5;
     margin: 0;
    text-align: center;
  }
  .sidfot .copyright {
   border-top: 1px solid #67584a;
- margin: 14px 0 0;
- padding-top: 8px;
+ margin: 16px 0 0;
+ padding-top: 10px;
   text-align: center;
- font-size: 12px;
+ font-size: 13px;
 }
 
 /* Innehåll på sidan Om oss. */

@@ -342,7 +342,7 @@ form nav{
 /* Här finns all koding relaterad till sidfoten */
 
 .sidfot {
-  padding: 22px 0 12px;
+  padding: 24px 0 14px;
   background: #352b23;
   color: #ffffff;
 }
@@ -350,7 +350,7 @@ form nav{
 .sidfot-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  gap: 24px;
 }
 
 .sidfot-grid > div {
@@ -365,27 +365,27 @@ form nav{
 
 .sidfot h3 {
   color: #c5a878;
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   font-weight: bold;
-  font-size: 16px;
+  font-size: 18px;
   text-align: center;
 }
 
 .sidfot p {
-  font-size: 14px;
+  font-size: 16px;
   color: #ffffff;
   text-align: center;
   max-width: none;
-  line-height: 1.4;
+  line-height: 1.5;
   margin: 0;
 }
 
 .sidfot .copyright {
   text-align: center;
-  font-size: 12px;
+  font-size: 13px;
   border-top: 1px solid #67584a;
-  margin: 14px 0 0;
-  padding-top: 8px;
+  margin: 16px 0 0;
+  padding-top: 10px;
 }
 
 @media (max-width: 700px) {
