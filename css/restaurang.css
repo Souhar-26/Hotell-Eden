@@ -200,12 +200,16 @@
 .om-oss-hero {
   background-image:
     linear-gradient(
-      rgba(255, 250, 242, 0.20),
-      rgba(255, 250, 242, 0.20)
+      rgba(0, 0, 0, 0.18),
+      rgba(0, 0, 0, 0.18)
     ),
     url("../images/restaurange2.jpg");
 
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+.om-oss-hero h1 {
+  text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.8);
 }
