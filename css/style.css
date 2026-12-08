@@ -274,7 +274,7 @@ a {
     content: none;
 }
 
-.hero-bilder img:not(:last-child) {
+.hero-bilder img: {
     filter: brightness(0.7);
 }
 
