@@ -1,0 +1,314 @@
+
+/* Här finns koding som gäller webbplatsens huvudmeny */
+.huvudmeny {
+    background-color:  #ffffff;
+    border-bottom: 1px solid #e7dfd2;
+    padding: 4px 0; 
+}
+
+.huvudmeny {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Här finns kodning för body */
+body {
+  margin: 0;
+  background-color:#EDE5D8;
+  color: #4a382c;
+  font-family: "Nunito Sans", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Menyn högst upp på sidan. */
+
+.meny-container {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.meny a {
+    font-size: 17px;
+    font-weight: 700;
+}
+.logotyp {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Baskerville, Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #1f1711;
+    text-decoration: none;
+}
+.logotyp img {
+    width: 150px;
+    height: auto;
+    display: block;
+   /* Justerar logotypens ljus och kontrast. */
+   filter: contrast(1.6) brightness(0.9)
+   drop-shadow(0 0 0.6px #2f231c);
+   padding: 4px;
+   border-radius: 4px;
+}
+.logotyp {
+    font-family: Baskerville, Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #2a211c;
+}
+
+.huvudmeny .logotyp img{
+     width: 120px;
+}
+
+/* Här finns koding relaterad till Navigations menyn */
+nav a{ 
+    color:#49382F; 
+    font-size: 14px;
+    font-family: "Nunito Sans" ;
+    font-weight: bold;
+    text-align: center;
+}
+
+/*När muspekaren hålls över länkarna syns hover effekten och även understrykning.*/
+nav a:hover {
+    color:#B69A68;
+    text-decoration: none;
+}
+nav a {
+
+     padding: 10px;
+     text-decoration: none;
+     font-size:17px;      
+}
+nav {
+     margin-top: 30px;    
+     margin-bottom: 30px; 
+ }
+
+.meny {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.meny li:last-child a {
+    background-color: #c5a878;
+    color: #211914;
+    font-weight: 700;
+}
+
+.meny li:last-child a:hover {
+    background-color: #4a382c;
+    color: #ffffff; } 
+
+/* Sidans herobild */
+.herobild{
+     background-image: url("../images/reception5.jpg");
+     background-size: cover;
+     background-position: center;
+     height: 500px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     margin: 0;
+}
+
+ /* Här finns koding relaterad till bokningsknappen, tillgängliga rum samt skicka in. */
+.boka-knapp{
+     background-color: #c5a878;
+     color: #ffffff;
+     padding: 10px 16px;
+     border-radius: 6px;
+  }
+
+.boka-knapp:hover{
+     background-color:#49382F;
+}
+
+.tillgängliga-rum{
+     
+     background-color: #c5a878;
+     color: #ffffff;
+     padding: 10px 16px;
+     border-radius: 6px; }
+
+.tillgängliga-rum:hover{
+     background-color:#49382F;
+}
+
+.Skicka{
+     background-color: #49382F;
+     color: #ffffff;
+     padding: 10px 16px;
+     border-radius: 6px; }
+
+
+/*Hemsidans olika rubriker */ 
+h1{
+  font-size: 45px;
+  text-align: center;
+  color:#ffffff ; 
+  font-family:"Baskerville";
+}
+
+h2{
+     font-size: 30px;
+     text-align: center;
+     color: #49382F;
+     font-family:"Baskerville";
+}
+
+h3{  
+     color:#c5a878;
+     font-family:"Baskerville", "Georgia", "serif";
+     text-align:left;
+    
+
+}
+
+p{
+     text-align: center;
+     line-height: 1.7;
+     max-width: 1300px;
+     color: #49382F;
+     font-family: "Nunito Sans";
+}
+
+
+/* Nedan finns styling för hur de olika sektionerna ska se ut */
+
+section{
+    background-color:#F7F4EE;
+    border-radius: 15px; 
+    max-width: 1150px;
+    border: 1px solid #49382fa1;
+    margin: 35px auto 45px;
+}
+
+ section img{
+  width: 500px;
+  height: 360px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto; 
+  border: 1px solid #c5a878;
+
+  }
+
+  /* Nedan dinns koding relaterad till hemsidans formulär. */
+  
+form{
+     background-color:white; 
+     max-width:600px;
+     margin: 9px auto 15px;   
+     border-radius: 10px; 
+     margin-top: 30px;
+     margin-bottom: 30px;
+     border: 1px solid #c5a878;
+
+}
+  form h2{
+     color:#49382F;
+     text-align:center;
+  }
+
+  .formulär input{
+     display:block;
+     padding: 12px;
+     border-radius: 5px;
+     background-color:white;
+     border: 1px solid #c5a878;
+     box-sizing:border-box;    
+     width: 60%;
+     margin: 9px auto 15px;   
+  }
+
+.formulär p{
+     text-align: center;
+     margin: 6px;
+}
+.formulär input{
+     padding: 13px;
+     margin-bottom: 5px;
+}
+.formulär{
+     padding: 15px;
+     margin-bottom: 10px;
+     text-align: center;
+}
+
+/* Här finns all koding relaterad till sidfoten */
+
+  .sidfot {
+    padding: 60px 0 25px;
+    background: #44352b;
+    color: #ffffff;
+  }
+
+  .sidfot-grid{
+     display: grid;
+     grid-template-columns: repeat(4,1fr);
+     gap: 35px;
+  }
+
+.container{  /* .container används för att justera sidfotens innehåll och behåll det centrerad*/
+     max-width: 1200px;
+     margin:0 auto;
+     padding: 0 20px;
+}
+
+  .sidfot h3{
+   color: #c5a878;
+   margin-top: 0;
+   font-weight: bold;
+   font-size: 19px;
+   
+  }
+
+  .sidfot p{
+ font-size: 17px;
+ color: #ffffff;
+ text-align: left;
+ max-width: none;
+ line-height: 1.6;
+  }
+
+  .sidfot ul {
+     padding: 0;
+    list-style: none; 
+  }
+
+  .sidfot li{
+     padding: 0;
+     margin-bottom: 8px;
+  }
+
+  .sidfot a{
+    color:#ffffff; 
+    font-size: 17px;
+    font-family: "Nunito Sans";
+    text-decoration: none;
+
+  }
+  .sidfot a:hover{
+    color:#c5a878;
+  }
+
+.copyright {
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #67584a;
+  margin-top: 40px;
+  padding-top: 20px;
+}
