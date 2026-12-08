@@ -528,6 +528,11 @@ a {
   text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.8);
 }
 
+.om-oss-sida .om-oss-hero {
+  min-height: 500px;
+  background-position: center 40%;
+}
+
 .om-oss-innehall {
   display: grid;
   grid-template-columns: 1fr 1fr;
