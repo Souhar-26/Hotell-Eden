@@ -592,11 +592,25 @@ a {
     animation: none;
 }
 
+.person4-sida > .konferens-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: rgba(25, 16, 10, 0.28);
+    pointer-events: none;
+}
+
 .person4-sida > .konferens-hero h1 {
     color: #ffffff;
     font-family: Baskerville, Georgia, serif;
     font-size: clamp(40px, 6vw, 64px);
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+}
+
+.person4-sida > .konferens-hero .hero-underrubrik {
+    color: #ffffff;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
 }
 
 .person4-sida > .konferens-hero .hero-knappar a {
@@ -606,11 +620,11 @@ a {
 .person4-sida > .konferens-intro {
     max-width: 850px;
     margin: 0 auto 28px;
-    padding: 48px 20px 16px;
+    padding: 36px;
     box-sizing: border-box;
-    background: transparent;
-    border: 0;
-    border-radius: 0;
+    background-color: #eee6d8;
+    border: 1px solid #dfd4c2;
+    border-radius: 12px;
 }
 
 .person4-sida > .konferens-intro h2 {
