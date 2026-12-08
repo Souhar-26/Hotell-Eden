@@ -462,6 +462,14 @@ a {
 .bokning {
     background: #eee6d8;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+.bokning > .container {
+    width: 100%;
 }
 .bokningsalternativ {
     display: grid;
