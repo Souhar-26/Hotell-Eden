@@ -146,6 +146,22 @@ nav {
      justify-content: center;
      align-items: center;
      margin: 0;
+     position: relative;
+     isolation: isolate;
+}
+
+.herobild::before {
+     content: "";
+     position: absolute;
+     inset: 0;
+     z-index: 0;
+     background: rgba(0, 0, 0, 0.18);
+}
+
+.herobild h1 {
+     position: relative;
+     z-index: 1;
+     text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.8);
 }
 
 .hotellrum-intro {
