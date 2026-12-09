@@ -633,6 +633,15 @@ a {
     background-color: #f8f4ed;
 }
 
+.person4-sida > section.intro-sektion {
+    max-width: 850px;
+    margin: 0 auto 28px;
+    padding: 48px 20px 16px;
+    background-color: #fcfbf7;
+    border: 0;
+    border-radius: 0;
+}
+
 .person4-sida > .konferens-hero {
     width: 100vw;
     max-width: none;
@@ -702,6 +711,11 @@ a {
 
 .person4-sida p {
     margin-bottom: 16px;
+}
+
+.person4-sida .intro-text {
+    margin: 0;
+    line-height: 1.6;
 }
 
 /* Formulär */
