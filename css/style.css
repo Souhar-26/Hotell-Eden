@@ -723,7 +723,12 @@ a {
 
 .person4-sida .intro-text {
     margin: 0;
-    line-height: 1.6;
+    padding: 10px 20px;
+    line-height: 1.4;
+}
+
+.person4-sida .intro-text:last-of-type {
+    padding-bottom: 15px;
 }
 
 /* Formulär */
