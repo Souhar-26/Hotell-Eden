@@ -269,7 +269,7 @@ a {
 }
 
 @keyframes hero-forsta-bild-overlay {
-    0% { opacity: 0; }
+    0% { opacity: 1; }
     2.4% { opacity: 1; }
     18% { opacity: 1; }
     20% { opacity: 0; }
