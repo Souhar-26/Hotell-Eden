@@ -698,6 +698,14 @@ a {
     margin-top: 0;
 }
 
+.person4-sida > section.intro-sektion h2 {
+    font-size: 40px;
+    font-weight: normal;
+    text-align: center;
+    color: #4a382c;
+    margin: 10px 0 15px;
+}
+
 .person4-sida h3 {
     font-size: 24px;
     color: #4a382c;
