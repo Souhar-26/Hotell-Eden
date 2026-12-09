@@ -644,6 +644,10 @@ a {
     animation: none;
 }
 
+.person4-sida > .konferens-hero .hero-content {
+    max-width: 900px;
+}
+
 .person4-sida > .konferens-hero h1 {
     color: #ffffff;
     font-family: Baskerville, Georgia, serif;
