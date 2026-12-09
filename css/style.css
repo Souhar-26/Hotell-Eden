@@ -541,7 +541,7 @@ a {
 .om-oss-hero h1 {
   width: 100%;
   font-size: 52px;
-  text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.8);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
 }
 
 .om-oss-sida .om-oss-hero {
