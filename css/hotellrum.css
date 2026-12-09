@@ -343,7 +343,7 @@ form nav{
   text-align: left;
 }
 
-.container{  /* .container används för att justera sidfotens innehåll och behåll det centrerad*/
+.container{  /* .container används för att justera sidfotens innehåll.*/
      max-width: 1200px;
      margin:0 auto;
      padding: 0 20px;
