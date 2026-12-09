@@ -1024,3 +1024,42 @@ img,
         grid-template-columns: 1fr;
     }
 }
+/* Herobild för erbjudandesidan */
+.person4-erbjudandehero {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    margin: 0;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.person4-erbjudandehero img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Gör rubriken tydlig mot bilden */
+.person4-erbjudandehero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.person4-erbjudandehero h1 {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size: clamp(32px, 5vw, 64px);
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.7);
+}
