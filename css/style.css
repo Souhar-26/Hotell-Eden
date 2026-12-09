@@ -256,6 +256,7 @@ a {
 
 .startsida .hero-bilder img:first-child {
     filter: brightness(0.9) sepia(0.18) saturate(0.9);
+    animation-name: hero-forsta-bild-direkt;
 }
 
 .hero-bilder::after {
@@ -310,6 +311,11 @@ a {
     18% { opacity: 1; }
    20% { opacity: 0; }
     100% { opacity: 0; }
+}
+
+@keyframes hero-forsta-bild-direkt {
+    0%, 2.4%, 18% { opacity: 1; }
+    20%, 100% { opacity: 0; }
 }
 
 /* Visar en stillbild om användaren föredrar mindre rörelse. */
