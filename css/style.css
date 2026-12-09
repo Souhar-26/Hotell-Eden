@@ -412,6 +412,8 @@ a {
 .tjänstkort {
     /* Regeln gäller varje kort som visar en tjänst. */
     background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
 }
 .tjänstkort img {
     height: 260px;
