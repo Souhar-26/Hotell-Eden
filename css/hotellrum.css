@@ -285,46 +285,49 @@ section{
 
   /* Nedan dinns koding relaterad till hemsidans formulär. */
   
-form{
-     background-color:white; 
-     max-width:600px;
-     margin: 15px auto 15px;   
-     border-radius: 10px; 
-     margin-top: 30px;
-     margin-bottom: 30px;
-     border: 1px solid #c5a878;
-
-}
-  form h2{
-     color:#49382F;
-     text-align:center;
-  }
-
-  .formulär input{
-     display:block;
-     padding: 13px;
-     border-radius: 5px;
-     background-color:white;
-     border: 1px solid #c5a878;
-     box-sizing:border-box;    
-     width: 60%;
-     margin: 0 auto 20px;   
-  }
-
-.formulär p{
-     text-align: center;
-     margin: 15px 12px;
+form {
+    box-sizing: border-box;
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #d5c5ae;
+    border-radius: 12px;
 }
 
-.formulär{ 
-     padding: 20px;
-     text-align: center;
-}
-form nav{
-     text-align: center;
-     padding-bottom: 30px;
+form h2 {
+    color: #49382f;
+    text-align: left;
+    font-weight: bold;
 }
 
+.formulär {
+    padding: 0;
+    text-align: left;
+}
+
+.formulär p {
+    margin: 16px 0 6px;
+    text-align: left;
+}
+
+.formulär input {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0 0 20px;
+    padding: 12px 14px;
+    border: 1px solid #b9aa95;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #4a382c;
+    font: inherit;
+}
+
+form nav {
+    padding-bottom: 0;
+    text-align: left;
+}
 /* Här finns all koding relaterad till sidfoten */
 
 .sidfot {
