@@ -143,7 +143,7 @@
 
 /* Bokningsrubrik */
 .spa-bokning h2 {
-  text-align: center;
+  text-align: left;
   font-family: Baskerville, Georgia, serif;
   font-size: 32px;
   font-weight: normal;
@@ -157,8 +157,8 @@
   flex-direction: column;
   gap: 12px;
   width: 100%;
-  max-width: 500px;
-  margin: 0 auto;
+  max-width: 100%;
+  margin: 0;
 }
 
 /* Etiketter */
